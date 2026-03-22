@@ -1,0 +1,30 @@
+# Window Keys  
+set $mod Mod4
+
+set $left h
+set $down j
+set $up k
+set $right l
+
+set $term foot
+
+set $menu $term -app-id="floating_tui" -e fsel 
+
+# Colors
+set $bg      #191919
+set $fg      #b2b2b2
+set $gray    #353535
+set $white   #eeeeee
+set $accent  #819b69
+set $urgent  #e67e80
+
+# Removes title bars and sets a slim 2px border for a cleaner monochrome look
+default_border pixel 2
+default_floating_border pixel 2
+
+gaps inner 8
+gaps outer 4
+
+# Only show gaps when more than one window is open (optional)
+smart_gaps on
+smart_borders on

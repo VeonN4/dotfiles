@@ -1,0 +1,11 @@
+set $config_path "$HOME/.config/sway/config.d"
+
+include $config_path/autostart
+
+include $config_path/variables
+include $config_path/system
+include $config_path/window_rules
+include $config_path/theme
+include $config_path/input/*
+include $config_path/scripts/*
+

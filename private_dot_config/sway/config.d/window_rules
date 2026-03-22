@@ -1,0 +1,5 @@
+for_window [app_id="floating_tui"] {
+    floating enable
+    resize set 860 570
+    move position center
+}

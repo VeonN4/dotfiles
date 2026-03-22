@@ -1,0 +1,42 @@
+@define-color foreground #eeeeee;
+@define-color foreground-inactive #aaaaaa;
+@define-color background #000000;
+
+* {
+  font-family: JetBrainsMono Nerd Font;
+  font-size: 17px;
+  padding: 0;
+  margin: 0;
+}
+
+#waybar {
+  color: @foreground;
+  background-color: @background;
+}
+
+#workspaces button {
+  color: @foreground-inactive;
+  padding-right: 0.5em;
+  transition: color 0.15s ease;
+}
+
+#workspaces button.focused {
+  color: @foreground;
+}
+
+#workspaces button.empty {
+  color: @foreground-inactive;
+}
+
+
+#wireplumber,
+#battery,
+#idle_inhibitor,
+#language,
+#network,
+#bluetooth,
+#memory,
+#cpu,
+#tray {
+  padding-right: 1em;
+}

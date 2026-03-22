@@ -1,0 +1,5 @@
+# Property Name         Border  BG      Text    Indicator Child Border
+client.focused          $white  $gray   $white  $accent   $white
+client.focused_inactive $gray   $bg     $fg     $bg       $gray
+client.unfocused        $gray   $bg     $fg     $bg       $gray
+client.urgent           $urgent $urgent $white  $urgent   $urgent

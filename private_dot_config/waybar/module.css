@@ -1,0 +1,31 @@
+.module {
+  margin: 0px 0.5rem;
+  color: red;
+  /* background-color: white; */
+}
+
+.modules-left {
+  padding: 7px;
+  margin: 5 0 5 10;
+  border-radius: 10px;
+  background: blue;
+}
+
+/*
+// 
+// Workspace
+//
+*/
+
+#workspaces {
+  padding: 0px 5px;
+}
+
+#workspaces button {
+  all: unset;
+  color: red;
+  /* padding: 0 1rem; */
+  padding: 0 1rem;
+  border-radius: 6px;
+  background-color: red;
+}
